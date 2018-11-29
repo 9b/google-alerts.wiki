@@ -4,7 +4,7 @@ This library is unofficial and does not use any formal Google APIs to access ale
 
 ``google-alerts setup --email <your.mail@foo.com> --password 'password'``
 
-Setup will take your credentials and encode them within a local configuration file. The configuration file is located at `~/.config/google_alerts/`. 
+Setup will take your credentials and encode them within a local configuration file. The configuration file is located at ``~/.config/google_alerts/``. 
 
 **You can test your authentication by performing a `list` operation on the command line:**
 
@@ -18,4 +18,4 @@ If a CAPTCHA is being thrown, you need to use the `seed` option on the command l
 
 ``google-alerts seed -d <driver location>``
 
-This process will spawn a Chrome window that navigates to the login screen and makes use of your existing saved credentials from your configuration file. These will be automatically filled in and progressed on the form without the need for user interaction. If the CAPTCHA is required, it will display and you will need to fill it in within a timely manner (15 seconds). Once successfully authenticated, a new `session` file will be created in `~/.config/google_alerts/` that will act as your authentication session. 
+This process will spawn a Chrome window that navigates to the login screen and makes use of your existing saved credentials from your configuration file. These will be automatically filled in and progressed on the form without the need for user interaction. If the CAPTCHA is required, it will display and you will need to fill it in within a timely manner (15 seconds). Once successfully authenticated, a new `session` file will be created in ``~/.config/google_alerts/`` that will act as your authentication session. 

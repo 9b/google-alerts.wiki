@@ -1,4 +1,10 @@
-This library is unofficial and does not use any formal Google APIs to access alerts. As such, in order to authenticate, we need to go through the normal user login flow. Doing this will sometimes trigger Google to show a CAPTCHA which breaks the standard authentication built into this library. Follow these steps to ensure you have setup the library successfully.
+Overview
+--------
+This library is unofficial and does not use any formal Google APIs to access alerts. As such, in order to authenticate, we need to go through the normal user login flow. Doing this will sometimes trigger Google to show a CAPTCHA which breaks the standard authentication built into this library. 
+
+Setup
+=====
+Follow these steps to ensure you have setup the library successfully.
 
 **Begin by running the setup on the command line:**
 

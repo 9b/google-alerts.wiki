@@ -25,3 +25,5 @@ If a CAPTCHA is being thrown, you need to use the `seed` option on the command l
 ``google-alerts seed -d <driver location>``
 
 This process will spawn a Chrome window that navigates to the login screen and makes use of your existing saved credentials from your configuration file. These will be automatically filled in and progressed on the form without the need for user interaction. If the CAPTCHA is required, it will display and you will need to fill it in within a timely manner (15 seconds). Once successfully authenticated, a new `session` file will be created in ``~/.config/google_alerts/`` that will act as your authentication session. 
+
+Note: The authentication process, seed or otherwise, will authenticate against StackOverflow. The reason for this is that Google treats partner applications differently than a direct login; security is more relaxed and so it's easier to successfully authenticate. If this concerns you, please propose a proper solution through a pull request or use another library. 
